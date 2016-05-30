@@ -152,4 +152,12 @@ In my testing, Bro and Suricata do not appreciate when you load balance for them
 
 You will need to manually modify the Suricata config if you want to enable/disable rulesets. By default only a few rulesets are enabled. This can be found in $install_dir/suricata/etc/suricata/suricata.yml. 
 
-If you want to add another ruleset to Suricata, you will need tell suricata.yml to load the file and then put the rule file in $install_dir/suricata/etc/suricata/rules 
+If you want to add another ruleset to Suricata, you will need tell suricata.yml to load the file and then put the rule file in $install_dir/suricata/etc/suricata/rules
+
+#Install Script Troubleshooting
+
+One of the things that i have seen cause trouble has been the rerunning of the install script many times. There are a lot of variables to set, and admittedly the docs may not be the most proficient. This build script will eventually be a distribution available in VM and ISO form. If you have run the install script a few times and are getting weird errors, I would recommend you start from scratch. Reinstall Centos/RHEL and start from square one. 
+
+PFring can have odd issues with kernel versions. If you are experiencing issues with the pfring install, I would recommend that you try to drop down a kernel minor version and see if that fixes the issue. Also note the "start from scratch" method if you have been banging your head on the wall for a bit. Please post an issue if you need help, I'll be more than happy to help out. 
+
+*video of install in the works*
